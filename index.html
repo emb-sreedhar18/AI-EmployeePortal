@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- header with h1 for Employee Portal and short subtitle -->
+    <header>
+        <h1>Employee Portal</h1>
+        <p>Manage and view employee information efficiently</p>
+    </header>
+ <!-- main section with an empty table for employees: columns name, Email, Department, Salary, Actions -->   
+  <main>
+    <!-- form with id "employee-form" containing inputs -->
+    <form id="employee-form">
+      <input type="text" id="name" name="name" placeholder="Name">
+      <input type="email" id="email" name="email" placeholder="Email">
+      <!-- department dropdown for department selection as options -->
+      <select id="department" name="department">
+        <option value="">Select Department</option>
+        <option value="HR">HR</option>
+        <option value="Finance">Finance</option>
+        <option value="Engineering">Engineering</option>
+        <option value="Marketing">Marketing</option>
+      </select>
+      <input type="number" id="salary" name="salary" placeholder="Salary">
+      <!-- submit button labelled "Add Employee" -->
+      <button type="submit">Add Employee</button>
+      <span class="error-message" id="error-message">Please fill all fields correctly.</span>
+    </form>
+
+    <!-- main section with a table for employees: columns name, Email, Department, Salary, Actions -->
+    <table id="employeeTable">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Department</th>
+          <th>Salary</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <!-- Employee rows will be dynamically added here -->
+      <tbody id="employee-table-body"></tbody>
+    </table>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
